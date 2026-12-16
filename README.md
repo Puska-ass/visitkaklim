@@ -1,2 +1,0 @@
-# visitkaklim
-q
